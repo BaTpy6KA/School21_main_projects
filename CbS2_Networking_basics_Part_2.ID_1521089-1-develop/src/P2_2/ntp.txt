@@ -1,0 +1,4 @@
+4 layer OSI protocol for NTP is UDP)))
+src.port - 123
+dst.port - 123
+Transmit timestamp - Jan  1, 2022 11:00:59.185632057 UTC 

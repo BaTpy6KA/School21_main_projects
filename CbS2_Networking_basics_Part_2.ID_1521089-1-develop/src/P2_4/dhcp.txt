@@ -1,0 +1,7 @@
+D - DHCP DISCOVER- клиент ищет доступные DHCP-серверы
+O - DHCP OFFER- сервер предлагает IP-адрес клиенту
+R - DHCP REQUEST- клиент запрашивает предложенный адрес
+A - DHCP ACKNOWLEDGE- сервер подтверждает выделение адреса
+
+Source Address: 0.0.0.0
+Destination Address: 255.255.255.255

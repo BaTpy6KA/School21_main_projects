@@ -1,0 +1,6 @@
+my.site: type A, class IN
+	Name: my.site
+	[Name Length: 7]
+	[Label Count: 2]
+	Type: A (1) (Host Address)
+	Class: IN (0x0001)

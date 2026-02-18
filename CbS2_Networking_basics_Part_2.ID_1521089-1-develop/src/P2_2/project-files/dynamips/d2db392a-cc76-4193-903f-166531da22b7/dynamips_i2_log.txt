@@ -1,0 +1,20 @@
+Nov 25 10:14:44.436 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 25 10:14:44.437 HYPERVISOR: Started on IP = localhost, TCP port = 35066.
+Nov 25 10:14:44.909 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 25 10:14:44.911 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\P2_2\project-files\dynamips 
+Nov 25 10:14:44.911 GENERAL: working_dir=C:\Users\user\GNS3\projects\P2_2\project-files\dynamips
+Nov 25 10:14:44.912 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\P2_2\project-files\dynamips\0d944b91-3db4-427f-b617-6928537056f7 
+Nov 25 10:14:44.916 GENERAL: working_dir=C:\Users\user\GNS3\projects\P2_2\project-files\dynamips\0d944b91-3db4-427f-b617-6928537056f7
+Nov 25 10:14:44.917 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Nov 25 10:14:44.920 VM: VM R2 created.
+Nov 25 10:14:44.921 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5005 
+Nov 25 10:14:44.921 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Nov 25 10:14:44.923 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Nov 25 10:14:44.924 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Nov 25 10:14:44.926 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/user/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.bin 
+Nov 25 10:14:44.927 HYPERVISOR: exec_cmd: c3745 set_mac_addr R2 c402.3080.0000 
+Nov 25 10:14:44.928 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Nov 25 10:14:44.929 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Nov 25 10:14:45.278 HYPERVISOR: exec_cmd: nio create_udp udp-4c242946-447e-4fa2-a1d1-eaceab7eb730 10004 127.0.0.1 10005 
+Nov 25 10:14:45.581 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-4c242946-447e-4fa2-a1d1-eaceab7eb730 
+Nov 25 10:14:45.583 HYPERVISOR: exec_cmd: vm get_status R2 
